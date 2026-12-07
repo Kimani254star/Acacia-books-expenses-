@@ -1,0 +1,7 @@
+# Acacia Expenses changes (7 Dec 2026)
+
+- Home page: removed the embedded landing page from acacia-books.vercel.app (404 DEPLOYMENT_NOT_FOUND). The app's own home page with Log in / Create account shows instead.
+- Expenses Dashboard rebuilt in the same format as the CRM dashboard: greeting with your first name, 7D / 30D / 90D / 12M / Custom range, Import CSV and lime New expense buttons, lime Total spend card, Payments made, Outstanding and Expense records cards with trend lines, Total spend chart (this period vs previous), dark Spend by category panel with paid share, Recent expenses, Pending approvals, Top suppliers, Overview and Quick actions.
+- It still counts Operational Costs and Bills (including Bulk and Recurring bills) together, as before.
+- Files changed: index.html, script.js (dashboard replaced inside the existing file, no new JS), sw.js (cache version).
+- All other pages (Expenses, Categories, Suppliers, Reports, Connect, Bills, GRN and the rest) are untouched.
