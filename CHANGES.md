@@ -5,3 +5,8 @@
 - It still counts Operational Costs and Bills (including Bulk and Recurring bills) together, as before.
 - Files changed: index.html, script.js (dashboard replaced inside the existing file, no new JS), sw.js (cache version).
 - All other pages (Expenses, Categories, Suppliers, Reports, Connect, Bills, GRN and the rest) are untouched.
+
+## Dashboard period filter
+- The period pills on the dashboard are now a dropdown: This financial year, Last financial year, Year to date, This month, Last month, This quarter, Last quarter, Last 30 days, Last 90 days, Last 12 months, This week, Today, All time, Custom range. From/To dates beside it show the selected range; editing them switches to Custom range.
+- Financial year starts in October (set window.ACX_FISCAL_START_MONTH to 1-12 to change it); quarters follow the financial year. The default view is unchanged.
+- File changed: script.js.
